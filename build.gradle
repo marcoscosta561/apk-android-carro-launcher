@@ -1,1 +1,6 @@
-plugins { id 'com.android.application' version '8.5.2' apply false }
+plugins { id 'com.android.application' }
+android {
+    namespace 'br.rota.app'
+    compileSdk 34
+    defaultConfig { applicationId 'br.rota.app'; minSdk 23; targetSdk 34; versionCode 1; versionName '1.0' }
+}
